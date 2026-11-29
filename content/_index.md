@@ -24,7 +24,7 @@ Thanks to all who attended our [AGM]({{<relref "blog/agm2025.md">}}) via Zoom!
 
 Past episodes are available [on YouTube](https://www.youtube.com/channel/UCq3QqJgdSJwk4nlmnnaH42Q/).
 
-For more details on how to view and participate, or to make a donation to support the show, are on the [Uptown Lockdown]({{<relref uptown_lockdown>}}) page.
+For more details on how to view and participate, see the [Uptown Lockdown]({{<relref uptown_lockdown>}}) page.
 
 ## Chat to us
 
