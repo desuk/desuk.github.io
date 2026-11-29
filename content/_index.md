@@ -38,14 +38,6 @@ Got a gig coming up with an Ellington element? <a href="mailto:desuk@dukeellingt
 
 DESUK member Frank Griffith has the following gigs coming up:
 
-**21 November 2026, 8:30PM** — Ma Boyles, 7 Tower Gardens, The Strand, Liverpool L3 1LG
-Frank Griffith with Johnny Mac, James Chadwick, Mike Hughes — Free
-Info: [parrjazz.co.uk](http://www.parrjazz.co.uk)
-
-**22 November 2026, 5–7PM** — The Cheese Cellar, 114 Allerton Road, Liverpool L18 8AG
-Frank Griffith with Michael Cearns (piano) — Free
-Info: [thecheesecellar.co.uk](http://www.thecheesecellar.co.uk)
-
 **13 December 2026, 5–7PM** — The Cheese Cellar, 114 Allerton Road, Liverpool L18 8AG
 Frank Griffith Trio — Free
 Info: [thecheesecellar.co.uk](http://www.thecheesecellar.co.uk)
@@ -68,10 +60,6 @@ Info: [zeffirellis.com](http://www.zeffirellis.com)
 ### Harmony In Harlem — Upcoming Concerts
 
 Harmony In Harlem has the following concerts coming up:
-
-**Friday 20 November 2026** — St Andrew's Street Baptist Church, Cambridge CB2 3AR
-Supported by Cambridge Jazz Festival — £17.50 (18+)
-Tickets: on the door or [online](https://www.harmonyinharlem.co.uk/concerts)
 
 **Sunday 29 November 2026, 3PM** — St John's ARC, St John's Walk, Market Street, Old Harlow CM17 0AJ
 An afternoon of Duke Ellington and Billy Strayhorn, with new feature pieces for soloists and new songs for vocalist Jane Mayo — £17.50 (18+)
