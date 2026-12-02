@@ -57,17 +57,6 @@ Info: [theherontheatre.com](http://www.theherontheatre.com)
 Frank Griffith w/ Richard Wetherall and Dave Tompkins — £10
 Info: [zeffirellis.com](http://www.zeffirellis.com)
 
-### Harmony In Harlem — Upcoming Concerts
-
-Harmony In Harlem has the following concerts coming up:
-
-**Sunday 29 November 2026, 3PM** — St John's ARC, St John's Walk, Market Street, Old Harlow CM17 0AJ
-An afternoon of Duke Ellington and Billy Strayhorn, with new feature pieces for soloists and new songs for vocalist Jane Mayo — £17.50 (18+)
-Tickets: on the door (cash only) or [online](https://www.harmonyinharlem.co.uk/concerts) (cards)
-Tel: 01279 442447 or 01279 417575
-
-More info: [harmonyinharlem.co.uk](https://www.harmonyinharlem.co.uk/) · [Facebook event (20 Nov)](https://www.facebook.com/events/1785325232706741/) · [Facebook event (29 Nov)](https://www.facebook.com/events/3453144791532006/)
-
 ### Once Upon a Time in Harlem — Documentary Screening
 
 Bertha DocHouse, London's home of documentary cinema, is screening *Once Upon a Time in Harlem*, a newly restored documentary built around footage captured by pioneering Black filmmaker William Greaves at a 1972 gathering of Harlem Renaissance artists, writers, musicians and intellectuals, hosted at Duke Ellington's townhouse.
