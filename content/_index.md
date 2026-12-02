@@ -68,6 +68,13 @@ Tel: 01279 442447 or 01279 417575
 
 More info: [harmonyinharlem.co.uk](https://www.harmonyinharlem.co.uk/) · [Facebook event (20 Nov)](https://www.facebook.com/events/1785325232706741/) · [Facebook event (29 Nov)](https://www.facebook.com/events/3453144791532006/)
 
+### Once Upon a Time in Harlem — Documentary Screening
+
+Bertha DocHouse, London's home of documentary cinema, is screening *Once Upon a Time in Harlem*, a newly restored documentary built around footage captured by pioneering Black filmmaker William Greaves at a 1972 gathering of Harlem Renaissance artists, writers, musicians and intellectuals, hosted at Duke Ellington's townhouse.
+
+**Playing from Monday 14 December 2026** — Bertha DocHouse, London
+Tickets and info: [dochouse.org](https://dochouse.org/event/once-upon-a-time-in-harlem/)
+
 ---
 
 Many of our members are musicians who perform Ellington material:
