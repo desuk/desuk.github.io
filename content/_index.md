@@ -63,7 +63,7 @@ Bertha DocHouse, London's home of documentary cinema, is screening *Once Upon a 
 
 > Once Upon a Time in Harlem is a remarkable newly restored documentary built around footage captured by pioneering Black filmmaker William Greaves's footage from a 1972 gathering of artists, writers, musicians and intellectuals from the Harlem Renaissance, hosted at Duke Ellington's townhouse. It's a fascinating record of Black artistic life and the film offers a rare opportunity to hear these cultural figures reflect on their work, history and politics.
 
-**Playing from Monday 14 December 2026** — Bertha DocHouse, central London
+**Playing from Monday 14 December 2026** — Bertha DocHouse, central London.
 Tickets and info: [dochouse.org](https://dochouse.org/event/once-upon-a-time-in-harlem/)
 
 ---
